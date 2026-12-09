@@ -1,0 +1,17 @@
+pedido_id,data,cliente,cidade,categoria,produto,quantidade,preco_unitario,status
+1001,2026-01-05,Ana Silva,São Paulo,Eletrônicos,Fone Bluetooth,2,150.00,Concluído
+1002,2026-01-12,Carlos Souza,Rio de Janeiro,Casa,Cafeteira Elétrica,1,280.50,Concluído
+1003,2026-01-18,Ana Silva,São Paulo,Livros,Clean Code,1,95.00,Concluído
+1004,2026-01-25,Mariana Lima,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,320.00,Cancelado
+1004,2026-01-25,Mariana Lima,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,320.00,Cancelado
+1005,2026-02-03,Pedro Santos,Curitiba,Esportes,Tênis de Corrida,1,450.00,concluido
+1006,2026-02-10,Juliana Costa,São Paulo,Eletrônicos,Mouse Sem Fio,3,89.90,CONCLUÍDO
+1007,2026-02-14,Lucas Oliveira,Porto Alegre,Casa,Aspirador Vertical,1,520.00,Concluído
+1008,2026-02-22,Fernanda Alves,Rio de Janeiro,Livros,Inteligência Artificial,2,110.00,Concluído
+1009,2026-03-04,Rafael Mendes,São Paulo,Esportes,Mochila Esportiva,2,140.00,Concluído
+1010,2026-03-11,Camila Rocha,Brasília,Eletrônicos,Monitor 24 Polegadas,1,890.00,Cancelado
+1011,2026-03-19,Bruno Martins,Curitiba,Casa,Liquidificador,1,199.90,Concluído
+1012,2026-03-27,Carlos Souza,Rio de Janeiro,Eletrônicos,Webcam HD,1,210.00,Concluído
+1013,2026-04-02,Beatriz Dias,São Paulo,Livros,Python para Análise de Dados,1,125.00,Concluído
+1014,2026-04-15,Diego Ferreira,Salvador,Esportes,Garrafa Térmica,4,65.00,Concluído
+1015,2026-04-21,Ana Silva,São Paulo,Eletrônicos,Hub USB-C,2,115.00,Concluído
